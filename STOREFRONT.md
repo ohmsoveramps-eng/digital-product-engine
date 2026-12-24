@@ -1,31 +1,35 @@
 # Digital Product Engine Storefront
 
-This is the operating reference for Frank Jarczynski's local-first MPC product storefront.
+Historical reference for Frank Jarczynski's local-first MPC product storefront. The current public catalog is maintained on [Gumroad](https://ohmsoveramps.gumroad.com). Prices and availability below were checked on December 24, 2026.
 
 ## Product Catalog
 
 | Product | Price | File or Service | Gumroad URL | Launch Status |
 | --- | ---: | --- | --- | --- |
-| The MPC Codex: First Track Fast | $19 intro / $29 normal | `dist/mpc-codex-first-track-fast-v1.pdf` | https://ohmsoveramps.gumroad.com/l/ulrcb | Published, live |
-| MPC Library Cleanup Audit | $79 | Service, manual PDF audit report | https://ohmsoveramps.gumroad.com/l/daitbg | Draft, pending cover image + contact email before publish |
+| The MPC Codex: First Track Fast | Free ($0+) | PDF + EPUB | https://ohmsoveramps.gumroad.com/l/ulrcb | Published, live |
+| The MPC Codex | $39.99 | PDF + EPUB | https://ohmsoveramps.gumroad.com/l/hxswi | Published, live |
+| Guide 00: Six Lessons from the Companion Guides | Free ($0+) | PDF + EPUB | https://ohmsoveramps.gumroad.com/l/tzvan | Published, live |
+| Six Companion Guides Bundle | $59.99 | PDF + EPUB | https://ohmsoveramps.gumroad.com/l/isjrja | Published, live |
+| The Complete Collection | $79.99 | PDF + EPUB | https://ohmsoveramps.gumroad.com/l/qhoaoo | Published, live |
+| MPC Library Cleanup Audit | $79 draft price | Service, manual PDF audit report | Not available for purchase | Unpublished draft |
 | MPCLII Vault loop packs | TBD | ZIP loop packs | `[gumroad-url]` | On hold pending audio clearance |
 
-## Revenue Target
+## Historical Revenue Target (original planning estimate)
 
 - Conservative month 1 target: `$419`
 - Optimistic month 1 target: `$2,374`
 
 ## Priority Order
 
-1. PDF first: publish `The MPC Codex: First Track Fast`.
-2. Audit second: publish `MPC Library Cleanup Audit`.
-3. Loop packs third: only after manual audio clearance.
+1. Use the live free guide and sampler to lead readers to relevant published books and companion guides.
+2. The audit service remains unpublished; do not promote it as available for purchase.
+3. Loop packs remain on hold pending manual audio clearance.
 
 ## Daily 30-Minute Operator Checklist
 
 1. Check Gumroad sales and buyer messages.
-2. Respond to MPC audit booking emails.
-3. Queue one social post pointing to either the Codex PDF or the audit service.
+2. Check the public guide links and buyer support messages.
+3. Use current published product links for approved promotion.
 
 ## Local File Links
 
@@ -44,4 +48,4 @@ This is the operating reference for Frank Jarczynski's local-first MPC product s
 
 ## Safety Boundary
 
-The PDF can be sold immediately. The audit service can be sold as a manual service. Loop packs are not launch-ready until a manual audio clearance listen confirms resale safety.
+Do not push the legacy excerpt JSON to Gumroad: it contains outdated pricing and copy. The live First Track Fast listing is free. The audit service remains in draft. Loop packs are not launch-ready until a manual audio clearance listen confirms resale safety.
