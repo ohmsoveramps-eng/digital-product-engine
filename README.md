@@ -1,15 +1,17 @@
-    # AI Digital Product Engine
+# AI Digital Product Engine
 
 Local-first operating files for turning verified MPC and technical assets into Gumroad-ready products.
 
-This repository tracks the public/storefront side of the business system. It intentionally excludes source DOCX files, raw drafts, generated PDFs, and private product assets.
+This repository contains historical local-first build and listing templates. It intentionally excludes source DOCX files, raw drafts, generated PDFs, and private product assets.
+
+**Current store:** [Ohms | Over | Amps on Gumroad](https://ohmsoveramps.gumroad.com). First Track Fast is free ($0 or an optional tip). Use the live catalog, not the older price or description values stored in the templates. Do not run a metadata push from the legacy excerpt JSON against the live product.
 
 ## Product Catalog
 
 | Product | Price | Type | Status |
 | --- | ---: | --- | --- |
-| The MPC Codex: First Track Fast | $19 intro / $29 normal | PDF download | Ready for Gumroad upload |
-| MPC Library Cleanup Audit | $79 | Manual service | Ready for Gumroad listing |
+| [The MPC Codex: First Track Fast](https://ohmsoveramps.gumroad.com/l/ulrcb) | Free ($0+) | PDF + EPUB | Published |
+| MPC Library Cleanup Audit | $79 draft price | Manual service | Unpublished draft |
 | MPCLII Vault loop packs | TBD | ZIP loop packs | Pending audio clearance |
 
 ## Setup
@@ -45,10 +47,9 @@ Output:
 
 ## Storefront Workflow
 
-1. Upload the Codex PDF product using `gumroad/mpc-codex-excerpt.json`.
-2. Create the audit service listing using `gumroad/mpc-audit-service.json`.
-3. Follow `gumroad/upload-checklist.md`.
-4. Keep `STOREFRONT.md` updated with final Gumroad URLs.
+1. Check [First Track Fast](https://ohmsoveramps.gumroad.com/l/ulrcb) and the live [MPC Codex](https://ohmsoveramps.gumroad.com/l/hxswi), [free companion sampler](https://ohmsoveramps.gumroad.com/l/tzvan), and [complete collection](https://ohmsoveramps.gumroad.com/l/qhoaoo).
+2. Treat the JSON listings and upload checklist as historical reference, not a release manifest.
+3. Keep `STOREFRONT.md` aligned with the verified live store.
 
 ## Gumroad Pages CLI
 
@@ -63,8 +64,9 @@ export GUMROAD_ACCESS_TOKEN=...   # app.gumroad.com/settings/advanced
 python3 gumroad_pages.py list                    # GET /v2/products
 python3 gumroad_pages.py create mpc-loop-packs    # scaffold gumroad/mpc-loop-packs.json
 python3 gumroad_pages.py preview mpc-codex-excerpt   # render local JSON, no network call
-python3 gumroad_pages.py push mpc-codex-excerpt      # PUT name/price/description/tags to product_id
 ```
+
+The `push` command writes live metadata, including pricing. The archived `mpc-codex-excerpt.json` is not the current offer. Do not push it. Reconcile any local template with the live listing before using a write command.
 
 `push` cannot touch the downloadable file or cover image, and `tags[]`
 support is unverified against the live API -- it prints the raw response so
