@@ -1,4 +1,6 @@
-# Gumroad Upload Checklist
+# Gumroad Upload Checklist (historical)
+
+**Do not execute this old checklist against live listings.** First Track Fast is already published as a free PDF + EPUB ($0 or an optional tip) at https://ohmsoveramps.gumroad.com/l/ulrcb. The old $19 launch price and excerpt JSON are superseded. Do not create another product, push this old metadata, or replace the existing download files based on these instructions. The audit service remains an unpublished draft; this checklist is not approval to publish.
 
 ## Product 1: MPC Codex Excerpt PDF
 
